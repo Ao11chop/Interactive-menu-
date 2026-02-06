@@ -1,0 +1,29 @@
+﻿@page "/monsters/{Id}"
+@inject InteractiveMenu.Services.IGameDataService Data
+@using Microsoft.AspNetCore.Components
+
+@code {
+    [Parameter] public string Id { get; set; } = string.Empty;
+    private InteractiveMenu.Models.Character? monster;
+
+    protected override void OnParametersSet()
+    {
+        monster = Data.GetCharacter(Id);
+    }
+}
+
+@if (monster is null)
+{
+    <h1>Monster not found</h1>
+}
+else
+{
+    <h1>@monster.Name</h1>
+    <img src="@monster.ImageUrl" alt="@monster.Name" class="img-fluid mb-3" />
+    <p>@monster.Description</p>
+    <ul>
+        <li>Health: @monster.Health</li>
+        <li>Attack: @monster.Attack</li>
+        <li>Defense: @monster.Defense</li>
+    </ul>
+}

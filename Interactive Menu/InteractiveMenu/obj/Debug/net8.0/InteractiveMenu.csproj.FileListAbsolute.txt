@@ -1,0 +1,64 @@
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\bin\Debug\net8.0\appsettings.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.staticwebassets.runtime.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.staticwebassets.endpoints.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.exe
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.deps.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.runtimeconfig.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.dll
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.pdb
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.AssemblyInfoInputs.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.AssemblyInfo.cs
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.csproj.CoreCompileInputs.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\scopedcss\bundle\InteractiveMenu.styles.css
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\scopedcss\projectbundle\InteractiveMenu.bundle.scp.css
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.dll
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\refint\InteractiveMenu.dll
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.pdb
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.genruntimeconfig.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\InteractiveMenuDAV\InteractiveMenu\InteractiveMenu\obj\Debug\net8.0\ref\InteractiveMenu.dll
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\bin\Debug\net8.0\appsettings.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.staticwebassets.endpoints.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.staticwebassets.runtime.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.exe
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.deps.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.runtimeconfig.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.dll
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\bin\Debug\net8.0\InteractiveMenu.pdb
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.AssemblyInfoInputs.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.AssemblyInfo.cs
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.csproj.CoreCompileInputs.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\scopedcss\bundle\InteractiveMenu.styles.css
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\scopedcss\projectbundle\InteractiveMenu.bundle.scp.css
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.dll
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\refint\InteractiveMenu.dll
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.pdb
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\InteractiveMenu.genruntimeconfig.cache
+C:\Users\osemo\OneDrive - East Tennessee State University\Documents\c# Class\Interactive Menu\InteractiveMenu\obj\Debug\net8.0\ref\InteractiveMenu.dll

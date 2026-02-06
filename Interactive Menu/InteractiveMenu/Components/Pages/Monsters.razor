@@ -1,0 +1,22 @@
+﻿@page "/monsters"
+@inject InteractiveMenu.Services.IGameDataService Data
+
+<h1>Monsters</h1>
+
+@foreach (var m in Data.Characters.Where(c => c.Type == InteractiveMenu.Models.CharacterType.Monster))
+{
+    <div class="card mb-3">
+        <div class="row g-0">
+            <div class="col-4 col-md-3">
+                <img class="img-fluid" src="@m.ImageUrl" alt="@m.Name" />
+            </div>
+            <div class="col-8 col-md-9">
+                <div class="card-body">
+                    <h5 class="card-title">@m.Name</h5>
+                    <p class="card-text">@m.Description</p>
+                    <a class="btn btn-primary" href="/monsters/@m.Id">Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+}

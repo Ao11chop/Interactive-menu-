@@ -1,0 +1,29 @@
+﻿@page "/items/{Id}"
+@inject InteractiveMenu.Services.IGameDataService Data
+@using Microsoft.AspNetCore.Components
+
+@code {
+    [Parameter] public string Id { get; set; } = string.Empty;
+    private InteractiveMenu.Models.Item? item;
+
+    protected override void OnParametersSet()
+    {
+        item = Data.GetItem(Id);
+    }
+}
+
+@if (item is null)
+{
+    <h1>Item not found</h1>
+}
+else
+{
+    <h1>@item.Name</h1>
+    <img src="@item.ImageUrl" alt="@item.Name" class="img-fluid mb-3" />
+    <p>@item.Description</p>
+    <ul>
+        <li>Type: @item.Type</li>
+        <li>Power: @item.Power</li>
+        <li>Value: @item.Value</li>
+    </ul>
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InteractiveMenu", "InteractiveMenu\InteractiveMenu.csproj", "{EFCE339F-8489-4485-98A8-373AB119B368}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFCE339F-8489-4485-98A8-373AB119B368}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFCE339F-8489-4485-98A8-373AB119B368}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFCE339F-8489-4485-98A8-373AB119B368}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFCE339F-8489-4485-98A8-373AB119B368}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CA10FB1A-F4E5-498B-BCDF-759E826C7599}
+	EndGlobalSection
+EndGlobal

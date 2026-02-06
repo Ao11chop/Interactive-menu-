@@ -1,0 +1,26 @@
+﻿@page "/player"
+@inject InteractiveMenu.Services.IGameDataService Data
+
+@code {
+    private InteractiveMenu.Models.Character? hero;
+    protected override void OnInitialized()
+    {
+        hero = Data.Characters.FirstOrDefault(c => c.Type == InteractiveMenu.Models.CharacterType.Player);
+    }
+}
+
+@if (hero is null)
+{
+    <h1>Hero not found</h1>
+}
+else
+{
+    <h1>@hero.Name</h1>
+    <img src="@hero.ImageUrl" alt="@hero.Name" class="img-fluid mb-3" />
+    <p>@hero.Description</p>
+    <ul>
+        <li>Health: @hero.Health</li>
+        <li>Attack: @hero.Attack</li>
+        <li>Defense: @hero.Defense</li>
+    </ul>
+}
